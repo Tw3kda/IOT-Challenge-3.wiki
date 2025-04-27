@@ -63,7 +63,7 @@ El sistema consta de los siguientes módulos:
 
 
 * Arquitectura IoT
-![Mapa mental](https://github.com/user-attachments/assets/99ebe349-cb5a-43c5-a56b-aa94e55ca5f5)
+![Mapa mental(1)](https://github.com/user-attachments/assets/8a75e2a6-2c67-4444-a729-d58bfac0a0fe)
 
 
 

@@ -17,8 +17,10 @@ El sistema monitorea en tiempo real el nivel del agua y la presencia de lluvia. 
 * Buzzer – Alarma sonora en caso de alerta alta.
 * Cables y protoboard – Para las conexiones.
 * Fuente de alimentación (ARDUINO UNO) – Para energizar el sistema.
+* Raspberry pi 5
+* Tarjeta microSD de GB
 
-### **Software Utilizado**
+### **Software Utilizado para la ESP32**
 
 #### **Arduino IDE**  
 - Entorno de desarrollo para programar y cargar código en el ESP32.  
@@ -30,9 +32,17 @@ El sistema monitorea en tiempo real el nivel del agua y la presencia de lluvia. 
 - **ArduinoJson** → Maneja datos en formato JSON.  
 - **ESPAsyncWebServer** → Servidor web asíncrono para mejor rendimiento.  
 - **SPIFFS** → Almacena archivos web (HTML, CSS, JS) en la memoria del ESP32.  
+- **PubSubClient** → Implementa comunicacion MQTT en la ESP32
 
 #### **Plugin ESP32FS**  
 - Permite subir archivos al SPIFFS desde Arduino IDE.  
+
+
+### **Software Utilizado para la RaspberryPi **
+
+
+
+
 
 ## Implementación
 1. Conexión de sensores y actuadores:

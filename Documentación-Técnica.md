@@ -174,6 +174,9 @@ Para mejorar el sistema, se plantean las siguientes acciones:
 - **Mejorar el plan Ubidots**: subir la opciones, ya que en la lógica necesitábamos del uso de eventos en la plataforma de Ubidots. lo que permitirá tener un relacionamiento de variables presentes en nuestro dashboard. 
 
 # 8. Anexos 
+Video de funcionamiento
+
+https://youtu.be/SJWXawvIGQg
 
 Codigo de la ESP32 
 

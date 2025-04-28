@@ -88,7 +88,8 @@ El **tablero de control** en Ubidots permite:
 
 - **Diagrama de bloques (hardware y software)**
 
-![image](https://github.com/user-attachments/assets/45ad5ea7-fc98-4727-bb80-001a8ba7d972)
+![image](https://github.com/user-attachments/assets/f206337f-65e1-475a-9f3a-bb3a07978889)
+
 
 - **Arquitectura IoT**
 

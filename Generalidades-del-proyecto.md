@@ -38,7 +38,42 @@ El sistema monitorea en tiempo real el nivel del agua y la presencia de lluvia. 
 - Permite subir archivos al SPIFFS desde Arduino IDE.  
 
 
-### **Software Utilizado para la RaspberryPi **
+### **Software Utilizado Para la ESP32**
+
+#### **Entorno de Desarrollo**
+- **Arduino IDE**: Entorno de desarrollo para programar y cargar código en el ESP32.
+
+#### **Librerías**
+- **LiquidCrystal** → Controla pantallas LCD (HD44780).
+- **WiFi** → Conecta el ESP32 a redes WiFi.
+- **ArduinoJson** → Maneja datos en formato JSON.
+- **ESPAsyncWebServer** → Servidor web asíncrono para mejor rendimiento.
+- **SPIFFS** → Almacena archivos web (HTML, CSS, JS) en la memoria del ESP32.
+
+#### **Plugin ESP32FS**
+- Permite subir archivos al SPIFFS desde Arduino IDE.
+
+### **Software Utilizado Para la Raspberry Pi**
+
+#### **Entorno de Desarrollo**
+Python ejecutándose en una Raspberry Pi (o cualquier Linux que soporte Mosquitto, SQLite, y librerías Python).
+
+#### **Software Adicional**
+- **Mosquitto**: Servidor/broker MQTT instalado localmente en la Raspberry Pi.
+- **SQLite**: Motor de base de datos ligera, usado para almacenar datos históricos.
+
+#### **Librerías de Python**
+- **paho-mqtt**: Permite conectarse a brokers MQTT (como Mosquitto o Ubidots) para enviar y recibir mensajes.
+- **sqlite3**: Maneja bases de datos SQLite de forma local (inserciones, consultas, creación de tablas).
+- **json**: Codifica y decodifica datos en formato JSON (útil para comunicación con Ubidots y MQTT).
+- **time**: Gestiona tiempos, fechas, y pausas (sleep) en el programa.
+- **os**: Maneja directorios y archivos (verifica si existe la carpeta de la base de datos).
+- **threading**: Permite ejecutar tareas en paralelo (como enviar datos periódicamente sin detener la recepción MQTT).
+
+#### **Servicios en la Nube**
+- **Ubidots**: Plataforma IoT que recibe los datos enviados desde el ESP32/Raspberry y permite visualizar niveles, alarmas, etc.
+
+---
 
 
 

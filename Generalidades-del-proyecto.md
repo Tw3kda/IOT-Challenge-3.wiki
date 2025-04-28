@@ -20,22 +20,7 @@ El sistema monitorea en tiempo real el nivel del agua y la presencia de lluvia. 
 * Raspberry pi 5
 * Tarjeta microSD de GB
 
-### **Software Utilizado para la ESP32**
 
-#### **Arduino IDE**  
-- Entorno de desarrollo para programar y cargar código en el ESP32.  
-
-#### **Librerías**  
-
-- **LiquidCrystal** → Controla pantallas LCD (HD44780).  
-- **WiFi** → Conecta el ESP32 a redes WiFi.
-- **ArduinoJson** → Maneja datos en formato JSON.  
-- **ESPAsyncWebServer** → Servidor web asíncrono para mejor rendimiento.  
-- **SPIFFS** → Almacena archivos web (HTML, CSS, JS) en la memoria del ESP32.  
-- **PubSubClient** → Implementa comunicacion MQTT en la ESP32
-
-#### **Plugin ESP32FS**  
-- Permite subir archivos al SPIFFS desde Arduino IDE.  
 
 
 ### **Software Utilizado Para la ESP32**
